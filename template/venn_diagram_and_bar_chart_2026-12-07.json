@@ -1,0 +1,1166 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "usermeta": {
+    "information": {
+      "uuid": "a59afaf4-865a-4fb7-b3ee-b91dce7aff8b",
+      "generated": "2026-12-07T10:58:42.243Z",
+      "previewImageBase64PNG": "data:image/png;base64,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",
+      "name": "Deneb Venn Diagram and Bar Chart",
+      "description": "A 3-set Venn Diagram to present the sets and interactions along with a Bar Chart to enhance the visualization of set-and-interaction sizes.",
+      "author": "Greg Philps"
+    },
+    "deneb": {
+      "build": "2.0.0",
+      "metaVersion": 2,
+      "provider": "vegaLite",
+      "providerVersion": "6.4.3"
+    },
+    "interactivity": {
+      "tooltip": true,
+      "contextMenu": true,
+      "contextMenuSelector": true,
+      "selection": false,
+      "selectionMode": "simple",
+      "highlight": false,
+      "dataPointLimit": 50
+    },
+    "config": "{\r\n  \"view\": {\r\n    \"stroke\": null\r\n  },\r\n  \"autosize\": {\r\n    \"type\": \"fit\",\r\n    \"contains\": \"padding\"\r\n  },\r\n  \"font\": \"Segoe UI\",\r\n  // visual title\r\n  \"title\": {\r\n    \"fontSize\": 24,\r\n    \"fontWeight\": \"bold\",\r\n    \"fontStyle\": \"italic\",\r\n    \"color\": \"#4A4A4A\",\r\n    \"subtitleFontSize\": 16,\r\n    \"subtitleFontWeight\": \"normal\",\r\n    \"subtitleFontStyle\": \"italic\",\r\n    \"subtitleColor\": \"#969696\"\r\n  },\r\n  // chart title\r\n  // (title style already use for the visual title, so instead set directly in the specification itself)\r\n  // axes\r\n  \"axisX\": {\r\n    \"ticks\": false,\r\n    \"domain\": false,\r\n    \"grid\": true,\r\n    \"gridColor\": \"#E3E3E3\",\r\n    \"labels\": true,\r\n    \"labelFlush\": false,\r\n    \"labelFontSize\": 12,\r\n    \"labelFontWeight\": \"normal\",\r\n    \"labelFontStyle\": \"italic\",\r\n    \"labelColor\": \"#707070\"\r\n  },\r\n  \"axisY\": {\r\n    \"ticks\": false,\r\n    \"domain\": false,\r\n    \"grid\": false,\r\n    \"labels\": true,\r\n    \"labelFontSize\": 16,\r\n    \"labelFontWeight\": \"normal\",\r\n    \"labelFontStyle\": \"italic\",\r\n    \"labelColor\": \"#707070\"\r\n  },\r\n  // named styles\r\n  \"style\": {\r\n    \"_venn_leader_line_style\": {\r\n      \"color\": \"#3D3D3D\"\r\n    },\r\n    \"_venn_label_text_style\": {\r\n      \"fontSize\": 16,\r\n      \"fontWeight\": \"normal\",\r\n      \"fontStyle\": \"italic\",\r\n      \"color\": \"#707070\"\r\n    },\r\n    \"_separator_rule_style\": {\r\n      \"color\": \"#C9C9C9\",\r\n      \"strokeWidth\": 2,\r\n      \"strokeCap\": \"round\"\r\n    },\r\n    \"_bar_background_bar_style\": {\r\n      \"cornerRadius\": 4,\r\n      \"color\": \"#E3E3E3\",\r\n      \"opacity\": 0.5\r\n    },\r\n    \"_bar_foreground_bar_style\": {\r\n      \"cornerRadius\": 4,\r\n      \"opacity\": 0.9\r\n    }\r\n  }\r\n}",
+    "datasets": {
+      "dataset": [
+        {
+          "key": "__dataset.0__",
+          "name": "Interaction ID",
+          "description": "",
+          "kind": "column",
+          "type": "numeric",
+          "supportFieldConfiguration": {
+            "highlight": false,
+            "highlightStatus": false,
+            "highlightComparator": false,
+            "format": false,
+            "formatted": false,
+            "names": false
+          }
+        },
+        {
+          "key": "__dataset.1__",
+          "name": "Interaction",
+          "description": "",
+          "kind": "column",
+          "type": "text",
+          "supportFieldConfiguration": {
+            "highlight": false,
+            "highlightStatus": false,
+            "highlightComparator": false,
+            "format": false,
+            "formatted": false,
+            "names": false
+          }
+        },
+        {
+          "key": "__dataset.2__",
+          "name": "Type",
+          "description": "",
+          "kind": "column",
+          "type": "text",
+          "supportFieldConfiguration": {
+            "highlight": false,
+            "highlightStatus": false,
+            "highlightComparator": false,
+            "format": false,
+            "formatted": false,
+            "names": false
+          }
+        },
+        {
+          "key": "__dataset.3__",
+          "name": "Interaction Product",
+          "description": "",
+          "kind": "measure",
+          "type": "text",
+          "supportFieldConfiguration": {
+            "highlight": false,
+            "highlightStatus": false,
+            "highlightComparator": false,
+            "format": false,
+            "formatted": false,
+            "names": false
+          }
+        },
+        {
+          "key": "__dataset.4__",
+          "name": "Sales",
+          "description": "",
+          "kind": "measure",
+          "type": "numeric",
+          "supportFieldConfiguration": {
+            "highlight": false,
+            "highlightStatus": false,
+            "highlightComparator": false,
+            "format": false,
+            "formatted": false,
+            "names": false
+          }
+        }
+      ]
+    }
+  },
+  /*
+  "usermeta": {
+    "title": "Deneb Venn Diagram and Bar Chart",
+    "author": "Greg Philps",
+    "date": "2026-12-07",
+    "deneb version": "2.0.1",
+    "power bi desktop version": "2.160.1151.0",
+    "description": "A 3-set Venn Diagram to present the sets and interactions along with a Bar Chart to enhance the visualization of set-and-interaction sizes.",
+    "notes": "",
+    "template notes": "usermeta object is used by the Deneb template generation process and is thus overwritten, hence added here as a comment"
+  },
+  */
+  "title": {
+    "anchor": "start",
+    "align": "left",
+    "offset": 20,
+    "text": "Deneb Venn Diagram & Bar Chart",
+    "subtitle": [
+      "Sales by Category by Year by Country",
+      "Synthetic Sales Data"
+    ]
+  },
+  // standard Power BI dataset
+  "data": {
+    "name": "dataset"
+  },
+  "transform": [
+    // assign internal names to dataset fields
+    {
+      "calculate": "datum['__dataset.0__']",
+      "as": "_interaction_id"
+    },
+    {
+      "calculate": "datum['__dataset.1__']",
+      "as": "_interaction"
+    },
+    {
+      "calculate": "datum['__dataset.2__']",
+      "as": "_interaction_type"
+    },
+    {
+      "calculate": "datum['__dataset.3__']",
+      "as": "_interaction_product"
+    },
+    {
+      "calculate": "datum['__dataset.4__']",
+      "as": "_value"
+    },
+    // round value
+    {
+      "calculate": "toNumber( format( datum['_value'], '.0f' ) )",
+      "as": "_value"
+    },
+    // calculate totals
+    {
+      "calculate": "datum['_interaction_type'] == 'Set' ? datum['_value'] : 0",
+      "as": "_set_value"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "_set_value",
+          "as": "_total_value"
+        }
+      ]
+    },
+    // calculate percent
+    {
+      "calculate": "datum['_value'] / datum['_total_value']",
+      "as": "_value_percent_of_total_value"
+    },
+    // round percent
+    {
+      "calculate": "toNumber( format( datum['_value_percent_of_total_value'], '.4f' ) )",
+      "as": "_value_percent_of_total_value"
+    }
+  ],
+  "params": [
+    {
+      "name": "_venn_circle_stroke_colour",
+      "value": "#707070"
+    }
+  ],
+  "hconcat": [
+    {
+      "name": "VENN_DIAGRAM",
+      "title": {
+        "anchor": "middle",
+        "align": "center",
+        "offset": 20, // adjust as desired ensuring alignment with bar chart title
+        "text": "Venn Diagram",
+        // title style already use for the visual title, so instead set here directly (match style of bar chart)
+        "fontSize": 16,
+        "fontWeight": "normal",
+        "fontStyle": "italic"
+      },
+      "width": 160,
+      "height": 300,
+      "layer": [
+        {
+          "name": "VENN_PRODUCT_1",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 1"
+            }
+          ],
+          "mark": {
+            "type": "arc",
+            "theta": 0,
+            "theta2": {
+              "expr": "2 * PI"
+            },
+            "innerRadius": 0,
+            "outerRadius": 100,
+            "fill": "red",
+            "fillOpacity": 0.5,
+            // set stroke colour directly
+            "stroke": {
+              "expr": "_venn_circle_stroke_colour"
+            },
+            "x": 0,
+            "y": 100,
+            "tooltip": true
+          },
+          "encoding": {
+            "tooltip": [
+              {
+                "field": "__dataset.1__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.3__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.4__",
+                "type": "quantitative"
+              },
+              {
+                "field": "_sales_percent_of_set_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "format": ".0%"
+              }
+            ]
+          }
+        },
+        {
+          "name": "VENN_PRODUCT_2",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 2"
+            }
+          ],
+          "mark": {
+            "type": "arc",
+            "theta": 0,
+            "theta2": {
+              "expr": "2 * PI"
+            },
+            "innerRadius": 0,
+            "outerRadius": 100,
+            "fill": "blue",
+            "fillOpacity": 0.5,
+            // set stroke colour directly
+            "stroke": {
+              "expr": "_venn_circle_stroke_colour"
+            },
+            "x": 150,
+            "y": 100,
+            "tooltip": true
+          },
+          "encoding": {
+            "tooltip": [
+              {
+                "field": "__dataset.1__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.3__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.4__",
+                "type": "quantitative"
+              },
+              {
+                "field": "_sales_percent_of_set_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "format": ".0%"
+              }
+            ]
+          }
+        },
+        {
+          "name": "VENN_PRODUCT_3",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 3"
+            }
+          ],
+          "mark": {
+            "type": "arc",
+            "theta": 0,
+            "theta2": {
+              "expr": "2 * PI"
+            },
+            "innerRadius": 0,
+            "outerRadius": 100,
+            "fill": "green",
+            "fillOpacity": 0.5,
+            // set stroke colour directly
+            "stroke": {
+              "expr": "_venn_circle_stroke_colour"
+            },
+            "x": 75,
+            "y": 220,
+            "tooltip": true
+          },
+          "encoding": {
+            "tooltip": [
+              {
+                "field": "__dataset.1__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.3__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.4__",
+                "type": "quantitative"
+              },
+              {
+                "field": "_sales_percent_of_set_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "format": ".0%"
+              }
+            ]
+          }
+        },
+        {
+          "name": "VENN_INTERACTION_4",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 4"
+            }
+          ],
+          "mark": {
+            "type": "arc",
+            "tooltip": true,
+            "theta": 0,
+            "theta2": {
+              "expr": "2 * PI"
+            },
+            "innerRadius": 0,
+            "outerRadius": 26,
+            "color": "transparent",
+            "x": 75,
+            "y": 100
+          },
+          "encoding": {
+            "tooltip": [
+              {
+                "field": "__dataset.1__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.3__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.4__",
+                "type": "quantitative"
+              },
+              {
+                "field": "_sales_percent_of_set_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "format": ".0%"
+              }
+            ]
+          }
+        },
+        {
+          "name": "VENN_INTERACTION_5",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 5"
+            }
+          ],
+          "mark": {
+            "type": "arc",
+            "tooltip": true,
+            "theta": 0,
+            "theta2": {
+              "expr": "2 * PI"
+            },
+            "innerRadius": 0,
+            "outerRadius": 29,
+            "color": "transparent",
+            "x": 32,
+            "y": 164
+          },
+          "encoding": {
+            "tooltip": [
+              {
+                "field": "__dataset.1__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.3__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.4__",
+                "type": "quantitative"
+              },
+              {
+                "field": "_sales_percent_of_set_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "format": ".0%"
+              }
+            ]
+          }
+        },
+        {
+          "name": "VENN_INTERACTION_6",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 6"
+            }
+          ],
+          "mark": {
+            "type": "arc",
+            "tooltip": true,
+            "theta": 0,
+            "theta2": {
+              "expr": "2 * PI"
+            },
+            "innerRadius": 0,
+            "outerRadius": 29,
+            "color": "transparent",
+            "x": 120,
+            "y": 164
+          },
+          "encoding": {
+            "tooltip": [
+              {
+                "field": "__dataset.1__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.3__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.4__",
+                "type": "quantitative"
+              },
+              {
+                "field": "_sales_percent_of_set_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "format": ".0%"
+              }
+            ]
+          }
+        },
+        {
+          "name": "VENN_INTERACTION_7",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 7"
+            }
+          ],
+          "mark": {
+            "type": "arc",
+            "tooltip": true,
+            "theta": 0,
+            "theta2": {
+              "expr": "2 * PI"
+            },
+            "innerRadius": 0,
+            "outerRadius": 18,
+            "color": "transparent",
+            "x": 75,
+            "y": 138
+          },
+          "encoding": {
+            "tooltip": [
+              {
+                "field": "__dataset.1__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.3__",
+                "type": "nominal"
+              },
+              {
+                "field": "__dataset.4__",
+                "type": "quantitative"
+              },
+              {
+                "field": "_sales_percent_of_set_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "format": ".0%"
+              }
+            ]
+          }
+        },
+        {
+          "name": "VENN_LABEL_1",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 1"
+            },
+            {
+              "calculate": "[ datum['__dataset.1__'], datum['__dataset.3__'], format( datum['__dataset.4__'], ',.0f' ) ]",
+              "as": "_data_label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "right",
+            // "fontSize": 16,
+            // "fontStyle": "italic",
+            // "color": "black",
+            "x": -100,
+            "y": 0,
+            "style": "_venn_label_text_style"
+          },
+          "encoding": {
+            "text": {
+              "field": "_data_label",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "name": "VENN_LABEL_2",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 2"
+            },
+            {
+              "calculate": "[ datum['__dataset.1__'], datum['__dataset.3__'], format( datum['__dataset.4__'], ',.0f' ) ]",
+              "as": "_data_label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "fontSize": 16,
+            "fontStyle": "italic",
+            "color": "black",
+            "x": 250,
+            "y": 0
+          },
+          "encoding": {
+            "text": {
+              "field": "_data_label",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "name": "VENN_LABEL_3",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 3"
+            },
+            {
+              "calculate": "[ datum['__dataset.1__'], datum['__dataset.3__'], format( datum['__dataset.4__'], ',.0f' ) ]",
+              "as": "_data_label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "center",
+            "fontSize": 16,
+            "fontStyle": "italic",
+            "color": "black",
+            "x": 75,
+            "y": 340
+          },
+          "encoding": {
+            "text": {
+              "field": "_data_label",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "name": "VENN_LABEL_4",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 4"
+            },
+            {
+              "calculate": "[ datum['__dataset.1__'], datum['__dataset.3__'], format( datum['__dataset.4__'], ',.0f' ) ]",
+              "as": "_data_label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "center",
+            "fontSize": 16,
+            "fontStyle": "italic",
+            "color": "black",
+            "x": 75,
+            "y": -40
+          },
+          "encoding": {
+            "text": {
+              "field": "_data_label",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "name": "VENN_LABEL_5",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 5"
+            },
+            {
+              "calculate": "[ datum['__dataset.1__'], datum['__dataset.3__'], format( datum['__dataset.4__'], ',.0f' ) ]",
+              "as": "_data_label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "right",
+            "fontSize": 16,
+            "fontStyle": "italic",
+            "color": "black",
+            "x": -50,
+            "y": 240
+          },
+          "encoding": {
+            "text": {
+              "field": "_data_label",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "name": "VENN_LABEL_6",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 6"
+            },
+            {
+              "calculate": "[ datum['__dataset.1__'], datum['__dataset.3__'], format( datum['__dataset.4__'], ',.0f' ) ]",
+              "as": "_data_label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "fontSize": 16,
+            "fontStyle": "italic",
+            "color": "black",
+            "x": 200,
+            "y": 240
+          },
+          "encoding": {
+            "text": {
+              "field": "_data_label",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "name": "VENN_LABEL_7",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 7"
+            },
+            {
+              "calculate": "[ datum['__dataset.1__'], datum['__dataset.3__'], format( datum['__dataset.4__'], ',.0f' ) ]",
+              "as": "_data_label"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "fontSize": 16,
+            "fontStyle": "italic",
+            "color": "black",
+            "x": 160,
+            "y": 320
+          },
+          "encoding": {
+            "text": {
+              "field": "_data_label",
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "name": "VENN_LEADER_LINE_1",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 1"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "style": "_venn_leader_line_style"
+          },
+          "encoding": {
+            "x": {
+              "datum": -60,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              },
+              "axis": null
+            },
+            "y": {
+              "datum": 100,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              },
+              "axis": null
+            },
+            "x2": {
+              "datum": 0
+            },
+            "y2": {
+              "datum": 65
+            }
+          }
+        },
+        {
+          "name": "VENN_LEADER_LINE_2",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 2"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "style": "_venn_leader_line_style"
+          },
+          "encoding": {
+            "x": {
+              "datum": 150,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "y": {
+              "datum": 100,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "x2": {
+              "datum": 100
+            },
+            "y2": {
+              "datum": 65
+            }
+          }
+        },
+        {
+          "name": "VENN_LEADER_LINE_3",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 3"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "style": "_venn_leader_line_style"
+          },
+          "encoding": {
+            "x": {
+              "datum": 47,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "y": {
+              "datum": -10,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "x2": {
+              "datum": 47
+            },
+            "y2": {
+              "datum": 25
+            }
+          }
+        },
+        {
+          "name": "VENN_LEADER_LINE_4",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 4"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "style": "_venn_leader_line_style"
+          },
+          "encoding": {
+            "x": {
+              "datum": 47,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "y": {
+              "datum": 65,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "x2": {
+              "datum": 47
+            },
+            "y2": {
+              "datum": 98
+            }
+          }
+        },
+        {
+          "name": "VENN_LEADER_LINE_5",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 5"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "style": "_venn_leader_line_style"
+          },
+          "encoding": {
+            "x": {
+              "datum": -28,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "y": {
+              "datum": 20,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "x2": {
+              "datum": 20
+            },
+            "y2": {
+              "datum": 46
+            }
+          }
+        },
+        {
+          "name": "VENN_LEADER_LINE_6",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 6"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "style": "_venn_leader_line_style"
+          },
+          "encoding": {
+            "x": {
+              "datum": 120,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "y": {
+              "datum": 20,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "x2": {
+              "datum": 75
+            },
+            "y2": {
+              "datum": 46
+            }
+          }
+        },
+        {
+          "name": "VENN_LEADER_LINE_7",
+          "transform": [
+            {
+              "filter": "datum['__dataset.0__'] == 7"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "style": "_venn_leader_line_style"
+          },
+          "encoding": {
+            "x": {
+              "datum": 97,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "y": {
+              "datum": -6,
+              "type": "quantitative",
+              "scale": {
+                "domain": [
+                  0,
+                  100
+                ]
+              }
+            },
+            "x2": {
+              "datum": 47
+            },
+            "y2": {
+              "datum": 54
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "SEPARATOR",
+      "width": 20,
+      "height": 500,
+      "transform": [
+        {
+          "filter": "datum['__row__'] == 0"
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "y": -60,
+        "y2": 420,
+        "style": "_separator_rule_style"
+      },
+      "encoding": {
+        "x": {
+          "datum": 0,
+          "axis": null
+        }
+      }
+    },
+    {
+      "name": "BAR_CHART",
+      "title": {
+        "anchor": "middle",
+        "align": "left",
+        "offset": 60, // adjust as desired ensuring alignment with venn disgram title
+        "text": "Bar Chart",
+        // title style already use for the visual title, so instead set here directly (match style of venn diagram)
+        "fontSize": 16,
+        "fontWeight": "normal",
+        "fontStyle": "italic"
+      },
+      "width": 540,
+      "height": 400,
+      "encoding": {
+        "x": {
+          "type": "quantitative",
+          "axis": {
+            "title": null,
+            "labelOffset": 10,
+            "formatType": "pbiFormat",
+            // adjust Power BI format string as desired
+            "format": "0.%"
+          }
+        },
+        "y": {
+          "type": "nominal",
+          "sort": {
+            "op": "max",
+            "field": "_interaction_id",
+            "order": "ascending"
+          },
+          "axis": {
+            "title": null,
+            "labelPadding": 4,
+            "labelBaseline": "bottom",
+            // convert single line label to multipe lines
+            "labelExpr": "split( datum.label, '&' )"
+          }
+        }
+      },
+      "layer": [
+        {
+          "name": "BACKGROUND_BAR_SETS",
+          "transform": [
+            {
+              "calculate": "1",
+              "as": "_x"
+            }
+          ],
+          "mark": {
+            "type": "bar",
+            "style": "_bar_background_bar_style"
+          },
+          "encoding": {
+            "x": {
+              "field": "_x"
+            },
+            "y": {
+              "field": "_interaction_product"
+            }
+          }
+        },
+        {
+          "name": "FOREGROUND_BAR_SETS",
+          "transform": [
+            {
+              "calculate": "1*999",
+              "as": "_test_only_delete_me"
+            }
+          ],
+          "mark": {
+            "type": "bar",
+            "style": "_bar_foreground_bar_style",
+            "tooltip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "_value_percent_of_total_value"
+            },
+            "y": {
+              "field": "_interaction_product"
+            },
+            "color": {
+              "field": "__dataset.2__",
+              "type": "nominal",
+              "scale": {
+                "domain": [
+                  "Set",
+                  "__dataset.1__"
+                ],
+                "range": [
+                  {
+                    "expr": "pbiColor(0)"
+                  },
+                  {
+                    "expr": "pbiColor('neutral')"
+                  }
+                ]
+              },
+              // *** FIX *** WHY IS LEGEND NOT DISPLAYIING? ***
+              "legend": {
+                "orient": "bottom",
+                "symbolType": "circle",
+                "symbolSize": 300,
+                "labelFontSize": 14,
+                "labelFontStyle": "italic",
+                "title": "Legend - Bar Type",
+                "titleFontStyle": "italic",
+                "offset": -460,
+                "padding": 400
+              }
+            },
+            "tooltip": [
+              {
+                "field": "_interaction",
+                "type": "nominal",
+                "title": "__dataset.1__"
+              },
+              {
+                "field": "_interaction_product",
+                "type": "nominal",
+                "title": "__dataset.3__"
+              },
+              {
+                "field": "_value",
+                "type": "quantitative",
+                "title": "__dataset.4__",
+                "formatType": "pbiFormat",
+                // adjust Power Bi format string as desired
+                "format": "#,#"
+              },
+              {
+                "field": "_value_percent_of_total_value",
+                "type": "quantitative",
+                "title": "% of Total Sales",
+                "formatType": "pbiFormat",
+                // adjust Power Bi format string as desired
+                "format": "0%"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

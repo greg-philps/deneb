@@ -1,0 +1,411 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "usermeta": {
+    "information": {
+      "uuid": "8f830a33-bb49-44b5-970c-c7b39cca93c6",
+      "generated": "2026-12-07T10:48:14.063Z",
+      "previewImageBase64PNG": "data:image/png;base64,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",
+      "name": "Deneb Statistics",
+      "description": "A statistical analysis of a Power BI dataset consisting of categorized and subcategorized values. A line chart of density values, vertical rules at major probabilities, a shaded background rectangle for the interquartile range (IQR), and a summary of statistics is included.",
+      "author": "Greg Philps"
+    },
+    "deneb": {
+      "build": "2.0.0",
+      "metaVersion": 2,
+      "provider": "vegaLite",
+      "providerVersion": "6.4.3"
+    },
+    "interactivity": {
+      "tooltip": true,
+      "contextMenu": true,
+      "contextMenuSelector": true,
+      "selection": false,
+      "selectionMode": "simple",
+      "highlight": false,
+      "dataPointLimit": 50
+    },
+    "config": "{\n  \"view\": {\n    \"stroke\": null\n  },\n  \"autosize\": {\n    \"type\": \"fit\",\n    \"contains\": \"padding\"\n  },\n  \"font\": \"Segoe UI\", // global font\n  \"title\": {\n    \"fontSize\": 24,\n    \"fontWeight\": \"bold\",\n    \"fontStyle\": \"italic\",\n    \"color\": \"#4A4A4A\",\n    \"subtitleFontSize\": 16,\n    \"subtitleFontWeight\": \"normal\",\n    \"subtitleFontStyle\": \"italic\",\n    \"subtitleColor\": \"#969696\"\n  },\n  \"axisX\": {\n    \"titleFontSize\": 18,\n    \"titleFontWeight\": \"bold\",\n    \"titleFontStyle\": \"italic\",\n    \"titleColor\": \"#575757\",\n    \"ticks\": true,\n    \"tickColor\": \"#C9C9C9\",\n    \"domain\": true,\n    \"domainColor\": \"#C9C9C9\",\n    \"grid\": false,\n    \"labels\": true,\n    \"labelFontSize\": 12,\n    \"labelFontWeight\": \"normal\",\n    \"labelFontStyle\": \"italic\",\n    \"labelColor\": \"#969696\"\n  },\n  \"axisY\": {\n    \"titleFontSize\": 18,\n    \"titleFontWeight\": \"bold\",\n    \"titleFontStyle\": \"italic\",\n    \"titleColor\": \"#575757\",\n    \"ticks\": true,\n    \"tickColor\": \"#C9C9C9\",\n    \"domain\": true,\n    \"domainColor\": \"#C9C9C9\",\n    \"grid\": true,\n    \"gridColor\": \"#E3E3E3\",\n    \"labels\": true,\n    \"labelFontSize\": 12,\n    \"labelFontWeight\": \"normal\",\n    \"labelFontStyle\": \"italic\",\n    \"labelColor\": \"#969696\"\n  },\n  \"style\": {\n    // quantiles\n    \"_quantile_vertical_rule_style\": {\n      \"strokeWidth\": 1\n    },\n    \"_quantile_label_text_style\": {\n      \"font\": \"Segoe UI Semibold\",\n      \"fontSize\": 16,\n      \"fontWeight\": \"normal\",\n      \"fontStyle\": \"normal\"\n    },\n    // 25-75 background rectangle\n    \"_2575_background_rect_style\": {\n      \"color\": \"#E3E3E3\",\n      \"opacity\": 0.4\n    },\n    // density line\n    \"_density_line_style\": {\n      \"strokeWidth\": 2\n    },\n    // statistics\n    \"_statistics_background_rect_style\": {\n      \"cornerRadius\": 8,\n      \"stroke\": \"#E3E3E3\",\n      \"color\": \"white\",\n      \"opacity\": 0.4\n    },\n    \"statistics_label_text_style\": {\n      \"fontSize\": 12,\n      \"fontStyle\": \"italic\",\n      \"fontWeight\": \"normal\",\n      \"color\": \"#353535\"\n    }\n  }\n}",
+    "datasets": {
+      "dataset": [
+        {
+          "key": "__dataset.0__",
+          "name": "Make",
+          "description": "",
+          "kind": "column",
+          "type": "text",
+          "supportFieldConfiguration": {
+            "highlight": false,
+            "highlightStatus": false,
+            "highlightComparator": false,
+            "format": false,
+            "formatted": false,
+            "names": false
+          }
+        },
+        {
+          "key": "__dataset.1__",
+          "name": "Model",
+          "description": "",
+          "kind": "column",
+          "type": "text",
+          "supportFieldConfiguration": {
+            "highlight": false,
+            "highlightStatus": false,
+            "highlightComparator": false,
+            "format": false,
+            "formatted": false,
+            "names": false
+          }
+        },
+        {
+          "key": "__dataset.2__",
+          "name": "Combined (L/100 km)",
+          "description": "",
+          "kind": "column",
+          "type": "numeric"
+        }
+      ]
+    }
+  },
+  /*
+  "usermeta": {
+    "title": "Deneb Statistics",
+    "author": "Greg Philps",
+    "date": "2026-12-07", 
+    "deneb version": "2.0.1",
+    "power bi desktop version": "2.160.1151",
+    "description": "A statistical analysis of a Power BI dataset consisting of categorized and subcategorized values. A line chart of density values, vertical rules at major probabilities, a shaded background rectangle for the interquartile range (IQR), and a summary of statistics is included.",
+    "notes": "",
+    "template notes": "usermeta object is used by the Deneb template generation process and is thus overwritten, hence added here as a comment"
+  },
+  */
+  "title": {
+    "anchor": "start",
+    "align": "left",
+    "text": "Deneb Statistics",
+    "subtitle": [
+      "Vehicle Fuel Consumption Ratings",
+      "Data Source: Government of Canada - Model Year 2026",
+      "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+      "Select Manufacturers"
+    ],
+    "offset": 10
+  },
+  // standard Power BI dataset
+  "data": {
+    "name": "dataset"
+  },
+  "transform": [
+    // assign dev id to help identify dataset in data pane
+    {
+      "calculate": "101",
+      "as": "_DEV_ID"
+    },
+    // assign internal names to dataset fields
+    {
+      "calculate": "datum['__dataset.0__']",
+      "as": "_category"
+    },
+    {
+      "calculate": "datum['__dataset.1__']",
+      "as": "_subcategory"
+    },
+    {
+      "calculate": "datum['__dataset.2__']",
+      "as": "_value"
+    }
+  ],
+  "params": [
+    // get the rounded-up maximum X value for the dataset
+    // adjust the rounding to suit the dataset
+    {
+      "name": "_x_max",
+      "expr": "ceil( extent( pluck( data('dataset'), '__dataset.2__' ) )[1] / 10 ) * 10"
+    },
+    // get the rounded-up maximum Y value for the dataset
+    // adjust the rounding to suit the dataset
+    {
+      "name": "_y_max",
+      "expr": "ceil( extent( pluck( data('data_5'), 'density' ) )[1] * 100 ) / 100"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          {
+            "expr": "_x_max"
+          }
+        ]
+      }
+    },
+    "y": {
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          {
+            "expr": "_y_max"
+          }
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "name": "QUANTILES",
+      "transform": [
+        // assign dev id to help identify dataset in data pane
+        {
+          "calculate": "201",
+          "as": "_DEV_ID"
+        },
+        // calculate quantiles for the dataset
+        // https://vega.github.io/vega-lite/docs/quantile.html
+        {
+          "quantile": "_value",
+          "probs": [
+            0.05,
+            0.25,
+            0.5,
+            0.75,
+            0.95
+          ]
+          // default values used, so ["prob", "value"] are created
+        }
+      ],
+      "layer": [
+        {
+          "name": "QUANTILE_LINES",
+          "transform": [
+            // assign dev id to help identify dataset in data pane
+            {
+              "calculate": "301",
+              "as": "_DEV_ID"
+            },
+            {
+              "calculate": "datum.prob == 0.05 || datum.prob == 0.95 ? '#BB2649' : datum.prob == 0.25 || datum.prob == 0.50 || datum.prob == 0.75 ? '#969696' : 'transparent'",
+              "as": "_vertical_rule_colour"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "color": {
+              "expr": "datum['_vertical_rule_colour']"
+            },
+            "style": "_quantile_vertical_rule_style"
+          },
+          "encoding": {
+            "x": {
+              "field": "value"
+            }
+            // no Y value, rather X-only (so vertical)
+          }
+        },
+        {
+          "name": "QUANTILE_LABELS",
+          "transform": [
+            // assign dev id to help identify dataset in data pane
+            {
+              "calculate": "401",
+              "as": "_DEV_ID"
+            },
+            {
+              "calculate": "datum.prob == 0.05 ? 'P5' : datum.prob == 0.95 ? 'P95' : datum.prob == 0.25 ? 'Q1' : datum.prob == 0.50 ? 'Q2' : datum.prob == 0.75 ? 'Q3' : 'JUNK'",
+              "as": "_vertical_rule_label_text"
+            },
+            {
+              "calculate": "datum.prob == 0.05 || datum.prob == 0.95 ? '#BB2649' : datum.prob == 0.25 || datum.prob == 0.50 || datum.prob == 0.75 ? '#969696' : 'transparent'",
+              "as": "_vertical_rule_colour"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "y": 0.1,
+            "yOffset": -2,
+            "baseline": "bottom",
+            "color": {
+              "expr": "datum['_vertical_rule_colour']"
+            },
+            "text": {
+              "expr": "datum['_vertical_rule_label_text']"
+            },
+            "style": "_quantile_label_text_style"
+          },
+          "encoding": {
+            "x": {
+              "field": "value"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "25_75_RECTANGLE",
+      "mark": {
+        "type": "rect",
+        "style": "_2575_background_rect_style"
+      },
+      "encoding": {
+        "x": {
+          "aggregate": "q1",
+          "field": "_value"
+        },
+        "x2": {
+          "aggregate": "q3",
+          "field": "_value"
+        }
+      }
+    },
+    {
+      "name": "DENSITY_LINE_PLOT",
+      "transform": [
+        {
+          "density": "_value",
+          "bandwidth": 0.4
+        }
+      ],
+      "layer": [
+        {
+          "name": "LINE",
+          "mark": {
+            "type": "line",
+            // adjust Power BI theme colour as desired
+            "color": {
+              "expr": "pbiColor(0)"
+            },
+            "style": "_density_line_style"
+          },
+          "encoding": {
+            "x": {
+              "field": "value",
+              // adjust title to suit dataset
+              "title": "__dataset.2__",
+              "axis": {
+                // adjust number of ticks to suit dataset
+                "tickCount": 10
+              }
+            },
+            "y": {
+              "field": "density",
+              "title": "Distribution of Readings",
+              "axis": {
+                // adjust number of ticks to suit dataset
+                "tickCount": 5,
+                "formatType": "pbiFormat",
+                // adjust Power BI format string as desired
+                "format": "0.%"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "STATISTICS_BACKGROUND_RECTANGLE",
+      "mark": {
+        "type": "rect",
+        "x": 800,
+        "x2": "width",
+        "y": 10,
+        "y2": 120,
+        "style": "_statistics_background_rect_style"
+      }
+    },
+    {
+      "name": "STATISTICS",
+      "transform": [
+        // assign dev id to help identify dataset in data pane
+        {
+          "calculate": "601",
+          "as": "_DEV_ID"
+        },
+        {
+          "joinaggregate": [
+            {
+              "op": "stdev",
+              "field": "_value",
+              "as": "_stdev"
+            },
+            {
+              "op": "variance",
+              "field": "_value",
+              "as": "_variance"
+            },
+            {
+              "op": "mean",
+              "field": "_value",
+              "as": "_mean"
+            },
+            {
+              "op": "median",
+              "field": "_value",
+              "as": "_median"
+            },
+            {
+              "op": "q1",
+              "field": "_value",
+              "as": "_q1"
+            },
+            {
+              "op": "q3",
+              "field": "_value",
+              "as": "_q3"
+            }
+          ]
+        },
+        // calculate statistic labels
+        {
+          "calculate": "'Standard Deviation: ' + pbiFormat( datum._stdev, '#.0')",
+          "as": "_stdev_label"
+        },
+        {
+          "calculate": "'Variance: ' + pbiFormat( datum._variance, '#.0')",
+          "as": "_variance_label"
+        },
+        {
+          "calculate": "'Median: ' + pbiFormat( datum._median, '#.0')",
+          "as": "_median_label"
+        },
+        {
+          "calculate": "'Quartile 1 (Q1): ' + pbiFormat( datum._q1, '#.0')",
+          "as": "_q1_label"
+        },
+        {
+          "calculate": "'Mean (Q2): ' + pbiFormat( datum._mean, '#.0')",
+          "as": "_mean_label"
+        },
+        {
+          "calculate": "'Quartile 3 (Q3): ' + pbiFormat( datum._q3, '#.0')",
+          "as": "_q3_label"
+        },
+        // compose an array to enable multi-line display
+        {
+          "calculate": "[datum._stdev_label, datum._variance_label, datum._median_label, datum._q1_label, datum._mean_label, datum._q3_label]",
+          "as": "_statistics_label"
+        },
+        // keep only a single row
+        {
+          "filter": "datum['__row__'] == 0"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "x": "width",
+        "xOffset": -8,
+        "y": 10,
+        "yOffset": 18,
+        "style": "statistics_label_text_style"
+      },
+      "encoding": {
+        "text": {
+          "field": "_statistics_label",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

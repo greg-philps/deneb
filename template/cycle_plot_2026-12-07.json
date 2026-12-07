@@ -1,0 +1,341 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "usermeta": {
+    "information": {
+      "uuid": "8ff8aad9-add6-45f0-863a-f683ce2ae290",
+      "generated": "2026-12-07T10:40:08.304Z",
+      "previewImageBase64PNG": "data:image/png;base64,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",
+      "name": "Deneb Cycle Plot",
+      "description": "A Line Chart facetted by either months or weekdays. The period mean is displayed as well as a tooltip with additional calculations. A standard Power BI slicer is used for period type and 3-level hierarchical Power BI slicer is used for period.",
+      "author": "Greg Philps"
+    },
+    "deneb": {
+      "build": "2.0.0",
+      "metaVersion": 2,
+      "provider": "vegaLite",
+      "providerVersion": "6.4.3"
+    },
+    "interactivity": {
+      "tooltip": true,
+      "contextMenu": true,
+      "contextMenuSelector": true,
+      "selection": false,
+      "selectionMode": "simple",
+      "highlight": false,
+      "dataPointLimit": 50
+    },
+    "config": "{\r\n  // un-commment to hide facet boundaries\r\n  // \"view\": {\r\n  //   \"stroke\": null\r\n  // },\r\n  \"autosize\": {\r\n    \"type\": \"fit\",\r\n    \"contains\": \"padding\"\r\n  },\r\n  \"font\": \"Segoe UI\",\r\n  \"title\": {\r\n    \"fontSize\": 24,\r\n    \"fontWeight\": \"bold\",\r\n    \"fontStyle\": \"italic\",\r\n    \"color\": \"#4A4A4A\",\r\n    \"subtitleFontSize\": 16,\r\n    \"subtitleFontWeight\": \"normal\",\r\n    \"subtitleFontStyle\": \"italic\",\r\n    \"subtitleColor\": \"#969696\"\r\n  },\r\n  // facet header\r\n  \"header\": {\r\n    \"labelFontSize\": 14,\r\n    \"labelFontWeight\": \"normal\",\r\n    \"labelFontStyle\": \"italic\",\r\n    \"labelColor\": \"#575757\"\r\n  },\r\n  \"axisY\": {\r\n    \"titleFontSize\": 16,\r\n    \"titleFontWeight\": \"light\",\r\n    \"titleFontStyle\": \"italic\",\r\n    \"titleColor\": \"#575757\",\r\n    \"ticks\": true,\r\n    \"tickColor\": \"#C9C9C9\",\r\n    // adjust number of ticks to suit dataset\r\n    \"tickCount\": 10,\r\n    \"domain\": true,\r\n    \"domainColor\": \"#C9C9C9\",\r\n    \"grid\": true,\r\n    \"gridColor\": \"#E3E3E3\",\r\n    \"labels\": true,\r\n    \"labelFontSize\": 12,\r\n    \"labelFontWeight\": \"normal\",\r\n    \"labelFontStyle\": \"italic\",\r\n    \"labelColor\": \"#969696\"\r\n  },\r\n  \"style\": {\r\n    \"_daily_line_style\": {\r\n      \"strokeWidth\": 2,\r\n      \"color\": {\r\n        \"expr\": \"pbiColor(4)\"\r\n      },\r\n      \"opacity\": 1\r\n    },\r\n    \"_mean_rule_style\": {\r\n      \"strokeWidth\": 2,\r\n      \"color\": \"#969696\",\r\n      \"opacity\": 1\r\n    }\r\n  }\r\n}",
+    "datasets": {
+      "dataset": [
+        {
+          "key": "__dataset.0__",
+          "name": "Period Type",
+          "description": "Months or Weekdays",
+          "kind": "column",
+          "type": "text"
+        },
+        {
+          "key": "__dataset.1__",
+          "name": "Date",
+          "description": "The date to be displayed",
+          "kind": "column",
+          "type": "dateTime"
+        },
+        {
+          "key": "__dataset.2__",
+          "name": "Total Sales",
+          "description": "The value to be displayed",
+          "kind": "measure",
+          "type": "numeric"
+        }
+      ]
+    }
+  },
+  /*
+  "usermeta": {
+    "title": "Deneb Cycle Plot",
+    "author": "Greg Philps",
+    "date": "2026-12-07",
+    "deneb version": "2.0.1",
+    "power bi desktop version": "2.160.1151.0",
+    "description": "A Line Chart facetted by either months or weekdays. The period mean is displayed as well as a tooltip with additional calculations. A standard Power BI slicer is used for period type and 3-level hierarchical Power BI slicer is used for period.",
+    "notes": "",
+    "template notes": "usermeta object is used by the Deneb template generation process and is thus overwritten, hence added here as a comment"
+  },
+  */
+  "title": {
+    "anchor": "start",
+    "align": "left",
+    "offset": 20,
+    "text": {
+      "expr": "'Deneb Cycle Plot - ' + (_period_type == 'month' ? 'Months' : _period_type == 'weekday' ? 'Weekdays' : 'JUNK')"
+    },
+    "subtitle": "Synthetic Sales Data"
+  },
+  // standard Power BI dataset
+  "data": {
+    "name": "dataset"
+  },
+  "transform": [
+    // assign dev id to help identify dataset in data pane
+    {
+      "calculate": "100",
+      "as": "_DEV_ID"
+    },
+    // assign internal names to dataset fields
+    {
+      "calculate": "datum['__dataset.0__']",
+      "as": "_period_type2"
+    },
+    {
+      "calculate": "datum['__dataset.1__']",
+      "as": "_date"
+    },
+    {
+      "calculate": "datum['__dataset.2__']",
+      "as": "_value2"
+    },
+    // aggregate the dataset (in case there are multiple records per day)
+    {
+      "aggregate": [
+        {
+          "op": "sum",
+          "field": "_value2",
+          "as": "_value"
+        }
+      ],
+      "groupby": [
+        "_date"
+      ]
+    },
+    // calculate date values
+    {
+      "calculate": "year( datum['_date'] )",
+      "as": "_year_number"
+    },
+    {
+      "calculate": "month( datum['_date'] )", // zero-based
+      "as": "_month_number"
+    },
+    {
+      "calculate": "monthFormat( datum['_month_number'] )",
+      "as": "_month_name"
+    },
+    {
+      "calculate": "day( datum['_date'] )",
+      "as": "_weekday_number"
+    },
+    {
+      "calculate": "dayFormat( datum['_weekday_number'] )",
+      "as": "_weekday_name"
+    },
+    {
+      "calculate": "date( datum['_date'] )",
+      "as": "_day_of_month"
+    },
+    {
+      "calculate": "_period_type == 'month' ? datum['_month_number'] : _period_type == 'weekday' ? datum['_weekday_number'] : 'JUNK'",
+      "as": "_period_number"
+    },
+    {
+      "calculate": "_period_type == 'month' ? datum['_month_name'] : _period_type == 'weekday' ? datum['_weekday_name'] : 'JUNK'",
+      "as": "_period_name"
+    },
+    // calculate period mean
+    {
+      "joinaggregate": [
+        {
+          "op": "mean",
+          "field": "_value",
+          "as": "_mean_value"
+        }
+      ],
+      "groupby": [
+        "_period_number"
+      ]
+    }
+  ],
+  "params": [
+    // extract the period type from the Power BI dataset
+    {
+      "name": "_period_type",
+      "expr": "lower( data('dataset')[0]['__dataset.0__'] )"
+    }
+  ],
+  "spacing": 0,
+  "facet": {
+    "column": {
+      "field": "_period_name",
+      "sort": {
+        "op": "max",
+        "field": "_period_number"
+      },
+      "header": {
+        "labelOrient": "bottom",
+        "labelPadding": 4
+      },
+      "title": null
+    }
+  },
+  "spec": {
+    "width": 90,
+    "height": 640,
+    "encoding": {
+      "y": {
+        "type": "quantitative",
+        "axis": {
+          // adjust Power BI format string as desired
+          "labelExpr": "pbiFormat( datum.value, '#,0')",
+          // modify title text as desired
+          "title": "Sales (€)"
+        },
+        "scale": {
+          // modify domain to suit the data
+          "domainMax": 24000
+        }
+      }
+    },
+    "layer": [
+      {
+        "name": "FULL_DATA",
+        "transform": [
+          {
+            "calculate": "( datum['_value'] - datum['_mean_value'] ) / datum['_mean_value']",
+            "as": "_daily_percent_of_mean_value"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "tooltip": true,
+          "style": "_daily_line_style"
+        },
+        "encoding": {
+          "x": {
+            "field": "_day_of_month",
+            "type": "quantitative",
+            "axis": null
+          },
+          "y": {
+            "field": "_value"
+          },
+          "tooltip": [
+            {
+              "field": "_period_name",
+              "type": "nominal",
+              "title": "Period"
+            },
+            {
+              "field": "_date",
+              "type": "nominal",
+              "formatType": "pbiFormat",
+              // adjust Power BI format string as desired
+              "format": "dd-MMM-yyyy",
+              "title": "__dataset.1__"
+            },
+            {
+              "field": "_value",
+              "type": "quantitative",
+              "formatType": "pbiFormat",
+              // adjust Power BI format string as desired
+              "format": "#,#",
+              "title": "Daily Sales"
+            },
+            {
+              "field": "_mean_value",
+              "type": "quantitative",
+              "formatType": "pbiFormat",
+              // adjust Power BI format string as desired
+              "format": "#,#",
+              "title": "Period Mean Sales"
+            },
+            {
+              "field": "_daily_percent_of_mean_value",
+              "type": "quantitative",
+              "formatType": "pbiFormat",
+              // adjust 3-part Power BI format string as desired
+              "format": "+#.0%; -#.0%; 0",
+              "title": "% of Mean Sales"
+            }
+          ]
+        }
+      },
+      {
+        "name": "FULL_DATA_HALO",
+        "transform": [
+          {
+            "calculate": "( datum['_value'] - datum['_mean_value'] ) / datum['_mean_value']",
+            "as": "_daily_percent_of_mean_value"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 4,
+          "color": "transparent",
+          "tooltip": true,
+          "style": "_daily_line_style"
+        },
+        "encoding": {
+          "x": {
+            "field": "_day_of_month",
+            "type": "quantitative",
+            "axis": null
+          },
+          "y": {
+            "field": "_value"
+          },
+          "tooltip": [
+            {
+              "field": "_period_name",
+              "type": "nominal",
+              "title": "Period"
+            },
+            {
+              "field": "_date",
+              "type": "nominal",
+              "formatType": "pbiFormat",
+              // adjust Power BI format string as desired
+              "format": "dd-MMM-yyyy",
+              "title": "__dataset.1__"
+            },
+            {
+              "field": "_value",
+              "type": "quantitative",
+              "formatType": "pbiFormat",
+              // adjust Power BI format string as desired
+              "format": "#,#",
+              "title": "Daily Sales"
+            },
+            {
+              "field": "_mean_value",
+              "type": "quantitative",
+              "formatType": "pbiFormat",
+              // adjust Power BI format string as desired
+              "format": "#,#",
+              "title": "Period Mean Sales"
+            },
+            {
+              "field": "_daily_percent_of_mean_value",
+              "type": "quantitative",
+              "formatType": "pbiFormat",
+              // adjust 3-part Power BI format string as desired
+              "format": "+#.0%; -#.0%; 0",
+              "title": "% of Mean Sales"
+            }
+          ]
+        }
+      },
+      {
+        "name": "MEAN",
+        "mark": {
+          "type": "rule",
+          "style": "_mean_rule_style"
+        },
+        "encoding": {
+          "y": {
+            "field": "_mean_value"
+          }
+        }
+      }
+    ]
+  }
+}
