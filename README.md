@@ -5,6 +5,20 @@ A collection of Deneb templates using the Vega-Lite language
 
 <br>
 
+## 2026-12-07
+
+- Cycle Plot
+
+https://github.com/user-attachments/assets/19e1169b-db76-4a67-8d89-8a648bc2d245
+
+- Statistics
+
+https://github.com/user-attachments/assets/c032b40a-9c05-4dc5-b147-aab2eaacaa84
+
+- Venn Diagram and Bar Chart
+
+https://github.com/user-attachments/assets/7ea853ed-8950-4cd4-9208-52447e790aef
+
 ## 2026-10-13
 
 - Population Pyramid
